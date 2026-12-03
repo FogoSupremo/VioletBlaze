@@ -9,7 +9,7 @@ local tweenService = game:GetService("TweenService")
 local coreGui = game:GetService("CoreGui")
 loadstring(game:HttpGet("https://raw.githubusercontent.com/FogoSupremo/VioletBlaze/refs/heads/main/discord.lua"))()
 wait(3)
-args = { [1] = "RolePlayName", [2] = "" }
+args = { [1] = "RolePlayName", [2] = "「 😎 Sander XY Summer crack by TheRealBlox☀️ 」" }
 replicatedStorage.RE:FindFirstChild("1RPNam1eTex1t"):FireServer(unpack(args))
 args = { [1] = "PickingRPNameColor", [2] = Color3.new(1, 1, 0) }
 replicatedStorage.RE:FindFirstChild("1RPNam1eColo1r"):FireServer(unpack(args))
@@ -37,7 +37,7 @@ if game.placeId == 4924922222 then
   sanderXYUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/FogoSupremo/VioletBlaze/refs/heads/main/VioletBlaze.lua"))()
 
   local window = sanderXYUI:MakeWindow({
-    Name = "VioletBlaze",
+    Name = "Title of the library",
     HidePremium = false,
     SaveConfig = true,
     IntroEnabled = false,
@@ -51,11 +51,11 @@ if game.placeId == 4924922222 then
   })
 
   Tab:AddParagraph(
-    "🔥 VioletBlaze ☀️", "Hi, I'm FogoSupremo and thank you for using my project."
+    "😎 Sander XY Normal ☀️", "Hi, I'm SanderDev and thank you for using my project."
   )
 
   Tab:AddParagraph(" Version! ", " ☀️ V2 Summer! ☀️")
-  Tab:AddParagraph("VioletBlaze Update Changelog", "----------------------------")
+  Tab:AddParagraph("Sander XY Update Changelog", "----------------------------")
 
   Tab:AddParagraph(
     "Added ",
@@ -100,7 +100,7 @@ if game.placeId == 4924922222 then
   Tab:AddButton({
     Name = "Roblox Group",
     Callback = function()
-      setclipboard("https://www.roblox.com/pl/communities/35289663/BLAZE-V-Team#!/about")
+      setclipboard("https://www.roblox.com/pl/communities/35289663/Sander-X-Team#!/about")
     end,
   })
 
@@ -249,8 +249,8 @@ if game.placeId == 4924922222 then
     Name = "Custom Name:",
     Default = "",
     Options = {
-      "HACKER", "VioletBlaze THE BEST", "DARK WEB", "2026", "1x1x1x1", "OWNER",
-      "BYE SERVER FOREVER!",
+      "HACKER", "SANDER XY THE BEST", "DARK WEB", "2026", "1x1x1x1", "OWNER",
+      "BYE SANDER X FOREVER!",
     },
     Callback = function(value4)
       local findFirstChild2 = replicatedStorage:FindFirstChild("RE"):FindFirstChild("1RPNam1eTex1t")
@@ -260,12 +260,12 @@ if game.placeId == 4924922222 then
       else
         local v77 = {
           HACKER = "҉H҉҉A҉҉C҉҉K҉҉E҉҉R҉",
-          ["VIOLETBLAZE THE BEST"] = "҉V҉҉I҉҉O҉҉L҉҉E҉҉T҉ ҉B҉ ҉L҉҉A҉҉Z҉ ҉E҉҉T҉҉H҉҉E҉҉B҉҉E҉҉S҉҉T҉",
+          ["SANDER XY THE BEST"] = "҉S҉҉A҉҉N҉҉D҉҉E҉҉R҉ ҉X҉ ҉T҉҉H҉҉E҉ ҉B҉҉E҉҉S҉҉T҉",
           ["DARK WEB"] = "҉D҉҉A҉҉R҉҉K҉ ҉W҉҉E҉҉B҉",
           ["2026"] = "҉2҉҉0҉҉2҉҉6҉",
           ["1x1x1x1"] = "҉1҉҉x҉҉1҉҉x҉҉1҉҉x҉҉1҉",
           OWNER = "҉O҉҉W҉҉N҉҉E҉҉R҉",
-          ["BYE SERVER FOREVER!"] = "҉B҉҉Y҉҉E҉ ҉S҉҉E҉҉R҉҉V҉҉E҉҉R҉҉F҉҉O҉҉R҉҉E҉҉V҉҉E҉҉R҉҉!҉",
+          ["BYE SANDER X FOREVER!"] = "҉B҉҉Y҉҉E҉ ҉S҉҉A҉҉N҉҉D҉҉E҉҉R҉ ҉X҉ ҉F҉҉O҉҉R҉҉E҉҉V҉҉E҉҉R҉҉!҉",
         }
 
         if v77[value4] then
@@ -857,7 +857,7 @@ if game.placeId == 4924922222 then
             if value16.Name:lower():find("house") then
               if f54(value16) then
                 f53(
-                  "BLAZE Team", "Your Character Started Radioactived!",
+                  "XY Team", "Your Character Started Radioactived!",
                   "rbxassetid://130069738634749"
                 )
 
@@ -870,7 +870,7 @@ if game.placeId == 4924922222 then
             if not value17.Name:lower():find("house") then
               if f54(value17) then
                 f53(
-                  "BLAZE Team", "Your Character Started Radioactived!",
+                  "XY Team", "Your Character Started Radioactived!",
                   "rbxassetid://130069738634749"
                 )
 
@@ -908,7 +908,7 @@ if game.placeId == 4924922222 then
 
       if value18 then
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "You have enabled the Loop Radioactive Avatar.",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -977,7 +977,7 @@ if game.placeId == 4924922222 then
         end)
       else
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "You have disabled the Loop Radioactive Avatar.",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -1011,7 +1011,7 @@ if game.placeId == 4924922222 then
       firetouchinterest(humanoidRootPart3, catchFire, 1)
 
       starterGui:SetCore("SendNotification", {
-        Title = "BLAZE Team",
+        Title = "XY Team",
         Text = "Your Character Started Smoking!",
         Duration = 3,
         Icon = "rbxassetid://130069738634749",
@@ -1036,7 +1036,7 @@ if game.placeId == 4924922222 then
 
       if value21 then
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "You have enabled the Loop Smoke Avatar.",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -1065,7 +1065,7 @@ if game.placeId == 4924922222 then
         end)
       else
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "You have disabled the Loop Smoke Avatar.",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -1256,7 +1256,7 @@ if game.placeId == 4924922222 then
 
         if #v92 == 0 then
           starterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "You already have all the items",
             Duration = 3,
             Icon = "rbxassetid://130069738634749",
@@ -1280,7 +1280,7 @@ if game.placeId == 4924922222 then
           end
 
           starterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "You got missing items!",
             Duration = 3,
             Icon = "rbxassetid://130069738634749",
@@ -1777,7 +1777,7 @@ if game.placeId == 4924922222 then
   function f6()
     if not v24 or v24 == localPlayer4 then
       starterGui:SetCore("SendNotification", {
-        Title = "BLAZE Team",
+        Title = "XY Team",
         Text = "no player selected!",
         Duration = 3,
         Icon = "rbxassetid://130069738634749",
@@ -1821,7 +1821,7 @@ if game.placeId == 4924922222 then
   function f7()
     if not v24 or v24 == localPlayer4 then
       starterGui:SetCore("SendNotification", {
-        Title = "BLAZE Team",
+        Title = "XY Team",
         Text = "Select a player before starting!",
         Duration = 3,
         Icon = "rbxassetid://130069738634749",
@@ -1906,7 +1906,7 @@ if game.placeId == 4924922222 then
       if value44 then
         if not v24 or v24 == localPlayer4 then
           starterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "Select a player before starting!",
             Duration = 3,
             Icon = "rbxassetid://130069738634749",
@@ -2129,7 +2129,7 @@ if game.placeId == 4924922222 then
     Name = "Ban All From Your House *Build A House*",
     Callback = function()
       starterGui:SetCore("SendNotification", {
-        Title = "BLAZE Team",
+        Title = "XY Team",
         Text = "Done! (If it doesn't work Build a house)",
         Duration = 3,
         Icon = "rbxassetid://130069738634749",
@@ -2177,7 +2177,7 @@ if game.placeId == 4924922222 then
     Name = "UnBan All From Your House *Build A House*",
     Callback = function()
       starterGui:SetCore("SendNotification", {
-        Title = "BLAZE Team",
+        Title = "XY Team",
         Text = "Done! (If it doesn't work Build a house)",
         Duration = 3,
         Icon = "rbxassetid://130069738634749",
@@ -2322,7 +2322,7 @@ if game.placeId == 4924922222 then
         replicatedStorage.RE:FindFirstChild("1Player1sHous1e"):FireServer(unpack(args))
       else
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "Please enter a valid Music ID!",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -2632,18 +2632,18 @@ if game.placeId == 4924922222 then
 
   function f40(p22)
     if not p22 or p22 == "" then
-      f9("BLAZE Team", "Please enter a value!")
+      f9("XY Team", "Please enter a value!")
       return
     else
       local v133 = tonumber(p22)
 
       if not v133 then
-        f9("BLAZE Team", "Invalid value! Please enter a number.")
+        f9("XY Team", "Invalid value! Please enter a number.")
         return
       end
 
       if v133 < 0 or v133 > 100000000000000000000 then
-        f9("BLAZE Team", "Enter a valid value")
+        f9("XY Team", "Enter a valid value")
         return
       else
         local vehicles = workspace:FindFirstChild("Vehicles")
@@ -2654,7 +2654,7 @@ if game.placeId == 4924922222 then
           local findFirstChild12 = vehicles:FindFirstChild(localPlayer6.Name .. "Car")
 
           if not findFirstChild12 then
-            f9("BLAZE Team", "You don't have a car!")
+            f9("XY Team", "You don't have a car!")
             return
           else
             local vehicleSeat = nil
@@ -2669,7 +2669,7 @@ if game.placeId == 4924922222 then
             end
 
             if not vehicleSeat then
-              f9("BLAZE Team", "PLEASE REPORT IT!")
+              f9("XY Team", "PLEASE REPORT IT!")
               return
             else
               local topSpeed = vehicleSeat:FindFirstChild("TopSpeed")
@@ -2696,7 +2696,7 @@ if game.placeId == 4924922222 then
                 rturbo.Value = v133
               end
 
-              f9("BLAZE Team", "changed to: " .. v133)
+              f9("XY Team", "changed to: " .. v133)
               return
             end
           end
@@ -2753,14 +2753,14 @@ if game.placeId == 4924922222 then
 
         if v134 then
           game.StarterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "Every Car/Boat Object Has Been Teleported",
             Duration = 5,
             Icon = "rbxassetid://130069738634749",
           })
         else
           game.StarterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "There is no object :(",
             Duration = 5,
             Icon = "rbxassetid://130069738634749",
@@ -2810,14 +2810,14 @@ if game.placeId == 4924922222 then
 
         if v135 then
           game.StarterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "Every Horse Object Has Been Teleported",
             Duration = 5,
             Icon = "rbxassetid://130069738634749",
           })
         else
           game.StarterGui:SetCore("SendNotification", {
-            Title = "BLAZE Team",
+            Title = "XY Team",
             Text = "There is no object :(",
             Duration = 5,
             Icon = "rbxassetid://130069738634749",
@@ -3229,7 +3229,7 @@ if game.placeId == 4924922222 then
                   + Vector3.new(0, 5, 0))
 
                 starterGui:SetCore("SendNotification", {
-                  Title = "BLAZE Team",
+                  Title = "XY Team",
                   Text = "Teleported to vehicle: " .. findFirstChild13.Name .. " Car",
                   Duration = 3,
                   Icon = "rbxassetid://130069738634749",
@@ -3237,7 +3237,7 @@ if game.placeId == 4924922222 then
               end
             else
               starterGui:SetCore("SendNotification", {
-                Title = "BLAZE Team",
+                Title = "XY Team",
                 Text = "Vehicle not found: " .. findFirstChild13.Name .. " Car",
                 Duration = 3,
                 Icon = "rbxassetid://130069738634749",
@@ -3255,7 +3255,7 @@ if game.placeId == 4924922222 then
 
   function f10(text3)
     starterGui:SetCore("SendNotification", {
-      Title = "BLAZE Team",
+      Title = "XY Team",
       Text = text3,
       Duration = 3,
       Icon = "rbxassetid://130069738634749",
@@ -3539,7 +3539,7 @@ if game.placeId == 4924922222 then
     if not pcall(function()
       setColor = localPlayer7.PlayerGui.ToolGui.ToolSettings.Settings.PropsColor.SetColor
     end) or not setColor then
-      f15("BLAZE Team", "Internet Problems!", 5, "rbxassetid://130069738634749")
+      f15("XY Team", "Internet Problems!", 5, "rbxassetid://130069738634749")
       f16()
       return
     end
@@ -3581,7 +3581,7 @@ if game.placeId == 4924922222 then
     if v49 then
       if not f42(v49) then
         f15(
-          "BLAZE Team", "You don't have " .. v49 .. " – requesting it...", 5,
+          "XY Team", "You don't have " .. v49 .. " – requesting it...", 5,
           "rbxassetid://130069738634749"
         )
 
@@ -3610,7 +3610,7 @@ if game.placeId == 4924922222 then
 
           if not f42(p31) then
             f15(
-              "BLAZE Team", "You don't have " .. p31 .. " – requesting it...", 5,
+              "XY Team", "You don't have " .. p31 .. " – requesting it...", 5,
               "rbxassetid://130069738634749"
             )
 
@@ -4352,7 +4352,7 @@ if game.placeId == 4924922222 then
         v163 = true
 
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "Script started flinging players.",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -4385,7 +4385,7 @@ if game.placeId == 4924922222 then
         connect7 = nil
 
         starterGui:SetCore("SendNotification", {
-          Title = "BLAZE Team",
+          Title = "XY Team",
           Text = "Every player got flinged!.",
           Duration = 3,
           Icon = "rbxassetid://130069738634749",
@@ -4535,7 +4535,7 @@ if game.placeId == 4924922222 then
         toggleView(false)
 
         sanderXYUI:MakeNotification({
-          Name = "BLAZE V",
+          Name = "Sander X",
           Content = p46.Name .. " has left",
           Image = "rbxassetid://4483345998",
           Time = 5,
